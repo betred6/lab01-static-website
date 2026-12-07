@@ -2,13 +2,13 @@
 
 ## 🎬 Watch Me Build This Lab!
 
-[Watch the full walkthrough on Loom](https://www.loom.com/share/987de684da1647efa835ccd7aed55efe)
+[Watch the full walkthrough on Loom](https://www.loom.com/share/7b2ad67908054aad9d76b8bc47a45da7)
 
 ## Overview
 
 In this lab I hosted a static website on Azure Blob Storage — no virtual machine, no web server to manage. Azure serves the site content directly from a storage container through a public endpoint.
 
-**Live site:** https://stlab01betre.z13.web.core.windows.net/
+The resource group was deleted after recording, so the live site is no longer up — the screenshots below show it working.
 
 ## What I Built
 
