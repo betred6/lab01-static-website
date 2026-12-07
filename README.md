@@ -10,6 +10,10 @@ In this lab I hosted a static website on Azure Blob Storage — no virtual machi
 
 The resource group was deleted after recording, so the live site is no longer up — the screenshots below show it working.
 
+## Architecture
+
+![Lab 01 architecture diagram](lab01-static-website-architecture-diagram.png)
+
 ## What I Built
 
 - **Resource group:** `rg-lab01-betre` (East US) — a dedicated group so cleanup is one delete
